@@ -1,5 +1,5 @@
 // export const API = import.meta.env.VITE_API_URL || 'http://localhost:5000';
-export const API = import.meta.env.VITE_API_URL || `http://${window.location.hostname}:5000`;
+export const API = `https://radiance26-be.vercel.app`;
 
 export async function request(path, { method = 'GET', body, adminPassword } = {}) {
     const res = await fetch(`${API}${path}`, {
